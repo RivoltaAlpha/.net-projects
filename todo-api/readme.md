@@ -5,6 +5,7 @@ This tutorial walks you through creating a simple Todo API using ASP.NET Core's 
 ## What You'll Build
 
 By the end of this tutorial, you'll have a fully functional Todo API that can:
+
 - ✅ Create new todo items
 - ✅ Read/list all todos
 - ✅ Update existing todos

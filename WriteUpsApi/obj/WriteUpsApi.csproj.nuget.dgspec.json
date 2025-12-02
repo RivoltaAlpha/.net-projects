@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\projects\\.net\\WriteUpsApi\\WriteUpsApi.csproj": {}
+    "C:\\Users\\Tifany Nyawira\\Documents\\.NET\\.net-projects\\WriteUpsApi\\WriteUpsApi.csproj": {}
   },
   "projects": {
-    "D:\\projects\\.net\\WriteUpsApi\\WriteUpsApi.csproj": {
+    "C:\\Users\\Tifany Nyawira\\Documents\\.NET\\.net-projects\\WriteUpsApi\\WriteUpsApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\projects\\.net\\WriteUpsApi\\WriteUpsApi.csproj",
+        "projectUniqueName": "C:\\Users\\Tifany Nyawira\\Documents\\.NET\\.net-projects\\WriteUpsApi\\WriteUpsApi.csproj",
         "projectName": "WriteUpsApi",
-        "projectPath": "D:\\projects\\.net\\WriteUpsApi\\WriteUpsApi.csproj",
-        "packagesPath": "C:\\Users\\Tiff\\.nuget\\packages\\",
-        "outputPath": "D:\\projects\\.net\\WriteUpsApi\\obj\\",
+        "projectPath": "C:\\Users\\Tifany Nyawira\\Documents\\.NET\\.net-projects\\WriteUpsApi\\WriteUpsApi.csproj",
+        "packagesPath": "C:\\Users\\Tifany Nyawira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Tifany Nyawira\\Documents\\.NET\\.net-projects\\WriteUpsApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Tiff\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Tifany Nyawira\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -38,7 +38,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net9.0": {
@@ -90,7 +90,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

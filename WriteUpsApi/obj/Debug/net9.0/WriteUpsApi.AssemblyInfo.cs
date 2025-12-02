@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WriteUpsApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+46707ce0728cca0b1d632c3f67e9250284ddaead")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+859de48f1f92b2e29911ac10c7b5a04e47a455c9")]
 [assembly: System.Reflection.AssemblyProductAttribute("WriteUpsApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WriteUpsApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

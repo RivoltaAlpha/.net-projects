@@ -1148,19 +1148,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Tiff\\.nuget\\packages\\": {}
+    "C:\\Users\\Tifany Nyawira\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\projects\\C#\\TodoApi\\TodoApi.csproj",
+      "projectUniqueName": "C:\\Users\\Tifany Nyawira\\Documents\\.NET\\.net-projects\\todo-api\\TodoApi.csproj",
       "projectName": "TodoApi",
-      "projectPath": "D:\\projects\\C#\\TodoApi\\TodoApi.csproj",
-      "packagesPath": "C:\\Users\\Tiff\\.nuget\\packages\\",
-      "outputPath": "D:\\projects\\C#\\TodoApi\\obj\\",
+      "projectPath": "C:\\Users\\Tifany Nyawira\\Documents\\.NET\\.net-projects\\todo-api\\TodoApi.csproj",
+      "packagesPath": "C:\\Users\\Tifany Nyawira\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Tifany Nyawira\\Documents\\.NET\\.net-projects\\todo-api\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Tiff\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Tifany Nyawira\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -1184,7 +1184,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net9.0": {
@@ -1222,7 +1222,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
